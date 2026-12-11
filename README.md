@@ -26,7 +26,7 @@ https://quantum.cloud.ibm.com/learning/en/courses/use-a-qc-today/build-and-run-y
 
 ```
 pip install qiskit qiskit-ibm-runtime qiskit-aer
-``
+```
 
 ### First circuit (program)
 
@@ -50,4 +50,4 @@ The results are saved as png images.
 
 ```
 https://quantum.cloud.ibm.com/composer
-````
+```
