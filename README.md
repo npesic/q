@@ -46,6 +46,14 @@ Build your first program in phased approach:
 
 The results are saved as png images.
 
+### First experiment (Using Estimator)
+
+* code is in: `use-a-qc-today/first-quantum-experiment`
+* first just create the `phi-minus` Bell state and print it
+* second is to use the Bell state, add the Hamiltonian, connect backend, transpile it for the backend, set the estimater and run
+
+The end result is to get the value that represent the estimated `ground energy level` for the quantum state and given Hamiltonian (represents the horizontal field strength)
+
 ### References
 
 ```
